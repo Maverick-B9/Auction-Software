@@ -1,0 +1,454 @@
+[
+  {
+    "name": "Kuladeep P",
+    "role": "Bowler"
+  },
+  {
+    "name": "Akash V",
+    "role": "Ar"
+  },
+  {
+    "name": "Varun S",
+    "role": "Ar"
+  },
+  {
+    "name": "Manjunath SR",
+    "role": "Ar"
+  },
+  {
+    "name": "Nitish Kumar",
+    "role": "Batsman"
+  },
+  {
+    "name": "Tazeem Pasha",
+    "role": "Bowler"
+  },
+  {
+    "name": "Manish Gowda MR",
+    "role": "Ar"
+  },
+  {
+    "name": "Naveen",
+    "role": "Bowler"
+  },
+  {
+    "name": "Sumanth S",
+    "role": "Ar"
+  },
+  {
+    "name": "Amith N",
+    "role": "Batsman"
+  },
+  {
+    "name": "Dayanand m",
+    "role": "Ar"
+  },
+  {
+    "name": "Mahantesh Gowda SR",
+    "role": "Batsman"
+  },
+  {
+    "name": "Ruthik Roshan HC",
+    "role": "Batsman"
+  },
+  {
+    "name": "Santosh",
+    "role": "Ar"
+  },
+  {
+    "name": "Vinay K",
+    "role": "Ar"
+  },
+  {
+    "name": "Aditya D",
+    "role": "Ar"
+  },
+  {
+    "name": "Anjan Gowda M",
+    "role": "Batsman"
+  },
+  {
+    "name": "Arunram R",
+    "role": "Batsman"
+  },
+  {
+    "name": "Balaram B",
+    "role": "AR"
+  },
+  {
+    "name": "Chandan S",
+    "role": "Batsman"
+  },
+  {
+    "name": "Devasurya PS",
+    "role": "Ar"
+  },
+  {
+    "name": "Guru KR",
+    "role": "Batsman"
+  },
+  {
+    "name": "Sagar SL",
+    "role": "Batsman"
+  },
+  {
+    "name": "KP Dhanush",
+    "role": "Ar"
+  },
+  {
+    "name": "Milind Sharma",
+    "role": "Batsman"
+  },
+  {
+    "name": "Hemanth",
+    "role": "Bowler"
+  },
+  {
+    "name": "Ramu B",
+    "role": "Bowler"
+  },
+  {
+    "name": "Sachin Kumar SD",
+    "role": "Bowler"
+  },
+  {
+    "name": "Yashwanth M",
+    "role": "Batsman"
+  },
+  {
+    "name": "Vinod patel",
+    "role": "Batsman"
+  },
+  {
+    "name": "Venktesh S",
+    "role": "Bowler"
+  },
+  {
+    "name": "Shreyas S",
+    "role": "Ar"
+  },
+  {
+    "name": "Tejas P",
+    "role": "Ar"
+  },
+  {
+    "name": "Usama Azeem",
+    "role": "Ar"
+  },
+  {
+    "name": "Shishir MS",
+    "role": "Batsman"
+  },
+  {
+    "name": "Darshith",
+    "role": "Batsman"
+  },
+  {
+    "name": "Junaid",
+    "role": "Batsman"
+  },
+  {
+    "name": "Punith J",
+    "role": "Batsman"
+  },
+  {
+    "name": "Sagar HR",
+    "role": "Bowler"
+  },
+  {
+    "name": "Yashas Samrat",
+    "role": "Ar"
+  },
+  {
+    "name": "Amith K",
+    "role": "Ar"
+  },
+  {
+    "name": "Harshavardhan",
+    "role": "Ar"
+  },
+  {
+    "name": "Kishan Kumar",
+    "role": "Bowler"
+  },
+  {
+    "name": "Kishan Shetty",
+    "role": "Bowler"
+  },
+  {
+    "name": "Nrushal Raj",
+    "role": "Ar"
+  },
+  {
+    "name": "Suhash G",
+    "role": "Ar"
+  },
+  {
+    "name": "Yashas Raj",
+    "role": "Batsman"
+  },
+  {
+    "name": "Chiranth",
+    "role": "Bowler"
+  },
+  {
+    "name": "Deekshith R",
+    "role": "Ar"
+  },
+  {
+    "name": "Guru N",
+    "role": "Batsman"
+  },
+  {
+    "name": "Hemanth C",
+    "role": "Ar"
+  },
+  {
+    "name": "Shreyas SK",
+    "role": "Ar"
+  },
+  {
+    "name": "Uday",
+    "role": "Batsman"
+  },
+  {
+    "name": "Vaibhav N",
+    "role": "Ar"
+  },
+  {
+    "name": "Hitaish K",
+    "role": "Ar"
+  },
+  {
+    "name": "Manish M",
+    "role": "Batsman"
+  },
+  {
+    "name": "Umashankar",
+    "role": "Batsman"
+  },
+  {
+    "name": "Vaibhav N",
+    "role": "Ar"
+  },
+  {
+    "name": "Yashwanth SA",
+    "role": "Ar"
+  },
+  {
+    "name": "Abdul",
+    "role": "Batsman"
+  },
+  {
+    "name": "Amith Gowda",
+    "role": "Ar"
+  },
+  {
+    "name": "Deepak AM",
+    "role": "Ar"
+  },
+  {
+    "name": "Dhanush M",
+    "role": "Ar"
+  },
+  {
+    "name": "Thrishanth",
+    "role": "Ar"
+  },
+  {
+    "name": "Ujwal",
+    "role": "Ar"
+  },
+  {
+    "name": "Ullas",
+    "role": "Ar"
+  },
+  {
+    "name": "Abhishek HC",
+    "role": "Batsman"
+  },
+  {
+    "name": "Chethan S",
+    "role": "Ar"
+  },
+  {
+    "name": "Divesh",
+    "role": "Bowler"
+  },
+  {
+    "name": "Hemanth",
+    "role": "Ar"
+  },
+  {
+    "name": "Hitesh",
+    "role": "Batsman"
+  },
+  {
+    "name": "Jeevan",
+    "role": "Ar"
+  },
+  {
+    "name": "Kiran",
+    "role": "Batsman"
+  },
+  {
+    "name": "Sahid",
+    "role": "Batsman"
+  },
+  {
+    "name": "Prajwal",
+    "role": "Ar"
+  },
+  {
+    "name": "Manoj",
+    "role": "Batsman"
+  },
+  {
+    "name": "Alok",
+    "role": "Ar"
+  },
+  {
+    "name": "Arun",
+    "role": "Ar"
+  },
+  {
+    "name": "Balaji",
+    "role": "Ar"
+  },
+  {
+    "name": "Darshan",
+    "role": "Ar"
+  },
+  {
+    "name": "Nuthan Mourya",
+    "role": "Batsman"
+  },
+  {
+    "name": "Yashas",
+    "role": "Ar"
+  },
+  {
+    "name": "Ullas",
+    "role": "Batsman"
+  },
+  {
+    "name": "Shravan",
+    "role": "Batsman"
+  },
+  {
+    "name": "Thrishar MS",
+    "role": "Batsman"
+  },
+  {
+    "name": "Gowtham",
+    "role": "Batsman"
+  },
+  {
+    "name": "Adarsh S",
+    "role": "Batsman"
+  },
+  {
+    "name": "Aloke",
+    "role": "Batsman"
+  },
+  {
+    "name": "Darshan KM",
+    "role": "Batsman"
+  },
+  {
+    "name": "Pranav",
+    "role": "Bowler"
+  },
+  {
+    "name": "Rakshith",
+    "role": "Bowler"
+  },
+  {
+    "name": "Satish M",
+    "role": "Ar"
+  },
+  {
+    "name": "Sachin",
+    "role": "Batsman"
+  },
+  {
+    "name": "Kiran HS",
+    "role": "Batsman"
+  },
+  {
+    "name": "Manohar V",
+    "role": "Batsman"
+  },
+  {
+    "name": "Dhanush M",
+    "role": "Batsman."
+  },
+  {
+    "name": "Abhilash YD",
+    "role": "Batsman"
+  },
+  {
+    "name": "Darshan TB",
+    "role": "AR"
+  },
+  {
+    "name": "Danush",
+    "role": "AR"
+  },
+  {
+    "name": "Kishan",
+    "role": "Batsman"
+  },
+  {
+    "name": "Manish Gowda",
+    "role": "Bowler"
+  },
+  {
+    "name": "Mohammed Ashwaq",
+    "role": "Batsman"
+  },
+  {
+    "name": "Nikith P",
+    "role": "AR"
+  },
+  {
+    "name": "Nuthan R",
+    "role": "Batsman"
+  },
+  {
+    "name": "Skanda N",
+    "role": "Batsman"
+  },
+  {
+    "name": "S H Azlan",
+    "role": "AR"
+  },
+  {
+    "name": "Yogesh H",
+    "role": "AR"
+  },
+  {
+    "name": "Poornachandra Vallish",
+    "role": "AR"
+  },
+  {
+    "name": "Nikhil BL",
+    "role": "AR"
+  },
+  {
+    "name": "Chirag P",
+    "role": "Batsman"
+  },
+  {
+    "name": "Surya L",
+    "role": "Bowler"
+  },
+  {
+    "name": "Shakthi S",
+    "role": "AR"
+  },
+  {
+    "name": "Srujan M",
+    "role": "AR"
+  }
+]
